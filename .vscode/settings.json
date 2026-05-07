@@ -1,0 +1,26 @@
+{
+  // Desabilitar verificador ortográfico (spell checker)
+  "cSpell.enabled": false,
+  "spellright.language": [],
+  
+  // Desabilitar Code Spell Checker se estiver instalado
+  "cSpell.enableFiletypes": [],
+  
+  // Configurações adicionais para reduzir avisos
+  "editor.quickSuggestions": {
+    "other": true,
+    "comments": false,
+    "strings": false
+  },
+  
+  // Desabilitar problemas de ortografia em markdown
+  "markdown.validate.enabled": false,
+  
+  // Configurações de arquivos
+  "files.associations": {
+    "*.md": "markdown"
+  },
+  
+  // Desabilitar validação de links em markdown
+  "markdown.links.validate.enabled": false
+}

@@ -1,0 +1,215 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Custom scrollbar for auth page */
+.custom-scrollbar::-webkit-scrollbar {
+  width: 6px;
+}
+
+.custom-scrollbar::-webkit-scrollbar-track {
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 10px;
+}
+
+.custom-scrollbar::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.3);
+  border-radius: 10px;
+}
+
+.custom-scrollbar::-webkit-scrollbar-thumb:hover {
+  background: rgba(255, 255, 255, 0.5);
+}
+
+/* Elegant thin scrollbar for sidebar */
+[data-sidebar="content"]::-webkit-scrollbar {
+  width: 4px;
+}
+
+[data-sidebar="content"]::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+[data-sidebar="content"]::-webkit-scrollbar-thumb {
+  background: hsl(var(--muted-foreground) / 0.15);
+  border-radius: 10px;
+  transition: background 0.2s ease;
+}
+
+[data-sidebar="content"]::-webkit-scrollbar-thumb:hover {
+  background: hsl(var(--muted-foreground) / 0.25);
+}
+
+/* Firefox scrollbar */
+[data-sidebar="content"] {
+  scrollbar-width: thin;
+  scrollbar-color: hsl(var(--muted-foreground) / 0.15) transparent;
+}
+
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap');
+
+/* DesenvolveBem Design System - Warm, Trustworthy, Professional */
+
+@layer base {
+  :root {
+    /* Primary - Teal/Aqua (Trust, Health, Calm) */
+    --primary: 172 66% 40%;
+    --primary-foreground: 0 0% 100%;
+    
+    /* Secondary - Warm Coral (Warmth, Care) */
+    --secondary: 15 85% 65%;
+    --secondary-foreground: 0 0% 100%;
+    
+    /* Backgrounds */
+    --background: 40 40% 98%;
+    --foreground: 220 25% 20%;
+    
+    /* Cards & Surfaces */
+    --card: 0 0% 100%;
+    --card-foreground: 220 25% 20%;
+    
+    --popover: 0 0% 100%;
+    --popover-foreground: 220 25% 20%;
+    
+    /* Muted */
+    --muted: 40 30% 94%;
+    --muted-foreground: 220 15% 45%;
+    
+    /* Accent - Soft Lavender */
+    --accent: 260 60% 95%;
+    --accent-foreground: 260 50% 40%;
+    
+    /* Destructive */
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 100%;
+    
+    /* Success */
+    --success: 152 70% 45%;
+    --success-foreground: 0 0% 100%;
+    
+    /* Warning */
+    --warning: 38 95% 55%;
+    --warning-foreground: 0 0% 100%;
+    
+    /* Borders & Inputs */
+    --border: 40 25% 88%;
+    --input: 40 25% 88%;
+    --ring: 172 66% 40%;
+    
+    --radius: 0.75rem;
+    
+    /* Custom tokens */
+    --gradient-hero: linear-gradient(135deg, hsl(172 66% 40%) 0%, hsl(190 70% 50%) 50%, hsl(172 66% 40%) 100%);
+    --gradient-warm: linear-gradient(135deg, hsl(15 85% 65%) 0%, hsl(25 90% 70%) 100%);
+    --gradient-soft: linear-gradient(180deg, hsl(40 40% 98%) 0%, hsl(40 30% 95%) 100%);
+    --gradient-card: linear-gradient(145deg, hsl(0 0% 100%) 0%, hsl(40 30% 98%) 100%);
+    
+    --shadow-soft: 0 4px 20px -4px hsl(220 25% 20% / 0.08);
+    --shadow-medium: 0 8px 30px -8px hsl(220 25% 20% / 0.12);
+    --shadow-glow: 0 0 40px -10px hsl(172 66% 40% / 0.3);
+    
+    /* Sidebar */
+    --sidebar-background: 0 0% 98%;
+    --sidebar-foreground: 240 5.3% 26.1%;
+    --sidebar-primary: 240 5.9% 10%;
+    --sidebar-primary-foreground: 0 0% 98%;
+    --sidebar-accent: 240 4.8% 95.9%;
+    --sidebar-accent-foreground: 240 5.9% 10%;
+    --sidebar-border: 220 13% 91%;
+    --sidebar-ring: 172 66% 40%;
+  }
+
+  .dark {
+    --primary: 172 60% 50%;
+    --primary-foreground: 220 25% 10%;
+    
+    --secondary: 15 75% 55%;
+    --secondary-foreground: 0 0% 100%;
+    
+    --background: 220 25% 8%;
+    --foreground: 40 30% 95%;
+    
+    --card: 220 25% 12%;
+    --card-foreground: 40 30% 95%;
+    
+    --popover: 220 25% 12%;
+    --popover-foreground: 40 30% 95%;
+    
+    --muted: 220 20% 18%;
+    --muted-foreground: 40 20% 65%;
+    
+    --accent: 260 40% 25%;
+    --accent-foreground: 260 60% 80%;
+    
+    --destructive: 0 70% 50%;
+    --destructive-foreground: 0 0% 100%;
+    
+    --border: 220 20% 20%;
+    --input: 220 20% 20%;
+    --ring: 172 60% 50%;
+    
+    --sidebar-background: 240 5.9% 10%;
+    --sidebar-foreground: 240 4.8% 95.9%;
+    --sidebar-primary: 224.3 76.3% 48%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 240 3.7% 15.9%;
+    --sidebar-accent-foreground: 240 4.8% 95.9%;
+    --sidebar-border: 240 3.7% 15.9%;
+    --sidebar-ring: 172 60% 50%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-background text-foreground font-sans antialiased;
+    font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
+  }
+}
+
+@layer utilities {
+  .text-gradient-primary {
+    @apply bg-clip-text text-transparent;
+    background-image: var(--gradient-hero);
+  }
+  
+  .text-gradient-warm {
+    @apply bg-clip-text text-transparent;
+    background-image: var(--gradient-warm);
+  }
+  
+  .bg-gradient-hero {
+    background-image: var(--gradient-hero);
+  }
+  
+  .bg-gradient-warm {
+    background-image: var(--gradient-warm);
+  }
+  
+  .bg-gradient-soft {
+    background-image: var(--gradient-soft);
+  }
+  
+  .bg-gradient-card {
+    background-image: var(--gradient-card);
+  }
+  
+  .shadow-soft {
+    box-shadow: var(--shadow-soft);
+  }
+  
+  .shadow-medium {
+    box-shadow: var(--shadow-medium);
+  }
+  
+  .shadow-glow {
+    box-shadow: var(--shadow-glow);
+  }
+}

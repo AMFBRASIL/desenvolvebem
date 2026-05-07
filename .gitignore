@@ -1,0 +1,42 @@
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+node_modules
+dist
+dist-ssr
+*.local
+
+# Editor directories and files
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
+.idea
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# Env (secrets)
+.env
+.env.local
+
+# Production files (mas manter os examples)
+ecosystem.config.js
+deploy.sh
+.env.production
+backend/.env
+logs/
+dist/
+!.env.production.example
+!backend/.env.example
+
+# GitHub rejects blobs > 100 MB
+arquivos-nao-essenciais/desenvolvebem.zip

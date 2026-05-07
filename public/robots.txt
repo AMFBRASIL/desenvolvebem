@@ -1,0 +1,32 @@
+# Robots.txt for DesenvolveBem
+# https://desenvolvebem.com.br/robots.txt
+
+User-agent: Googlebot
+Allow: /
+Crawl-delay: 1
+
+User-agent: Bingbot
+Allow: /
+Crawl-delay: 1
+
+User-agent: Twitterbot
+Allow: /
+
+User-agent: facebookexternalhit
+Allow: /
+
+User-agent: *
+Allow: /
+Crawl-delay: 1
+
+# Sitemap
+Sitemap: https://desenvolvebem.com.br/sitemap.xml
+
+# Disallow private/admin areas
+Disallow: /dashboard
+Disallow: /profissional
+Disallow: /responsaveis
+Disallow: /escolas
+Disallow: /admin
+Disallow: /api
+Disallow: /auth

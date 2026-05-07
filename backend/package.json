@@ -1,0 +1,60 @@
+{
+  "name": "desenvolvebem-backend",
+  "version": "1.0.0",
+  "description": "Backend API para plataforma DesenvolveBem",
+  "main": "dist/server.js",
+  "scripts": {
+    "dev": "tsx watch src/server.ts",
+    "build": "tsc",
+    "start": "node dist/server.js",
+    "migrate": "tsx src/database/migrate.ts",
+    "migrate:run": "tsx src/database/runMigration.ts",
+    "migrate:001": "tsx src/database/runMigration.ts 001_add_assessment_price_and_payment_fields.sql",
+    "migrate:002": "tsx src/database/runMigration.ts 002_add_ai_report_field.sql",
+    "migrate:003": "tsx src/database/runMigration.ts 003_add_access_code_field.sql",
+    "migrate:004": "tsx src/database/runMigration.ts 004_create_system_settings_table.sql",
+    "migrate:005": "tsx src/database/runMigration.ts 005_update_support_email.sql",
+    "check:ai-field": "tsx src/database/checkAIReportField.ts",
+    "seed": "tsx src/database/seed.ts",
+    "test": "vitest"
+  },
+  "keywords": [
+    "api",
+    "backend",
+    "express",
+    "mysql"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "compression": "^1.7.4",
+    "cors": "^2.8.5",
+    "date-fns": "^3.0.6",
+    "dotenv": "^16.3.1",
+    "express": "^4.18.2",
+    "express-rate-limit": "^7.1.5",
+    "express-validator": "^7.3.1",
+    "helmet": "^7.1.0",
+    "jsonwebtoken": "^9.0.2",
+    "mercadopago": "^2.12.0",
+    "morgan": "^1.10.0",
+    "mysql2": "^3.6.5",
+    "nodemailer": "^6.9.8",
+    "openai": "^4.104.0",
+    "zod": "^3.22.4"
+  },
+  "devDependencies": {
+    "@types/bcryptjs": "^2.4.6",
+    "@types/compression": "^1.7.5",
+    "@types/cors": "^2.8.17",
+    "@types/express": "^4.17.21",
+    "@types/jsonwebtoken": "^9.0.5",
+    "@types/morgan": "^1.9.9",
+    "@types/nodemailer": "^6.4.14",
+    "@types/node": "^20.10.6",
+    "tsx": "^4.7.0",
+    "typescript": "^5.3.3",
+    "vitest": "^1.1.0"
+  }
+}

@@ -1,7 +1,7 @@
 #!/bin/bash
 
 # Script para testar backend pelo IP do servidor
-IP="localhost"
+IP="${API_HOST:-localhost}"
 PORT="3002"
 API_URL="http://${IP}:${PORT}/api"
 

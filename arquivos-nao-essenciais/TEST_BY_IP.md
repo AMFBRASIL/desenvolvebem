@@ -1,6 +1,6 @@
 # 🌐 Testando Backend pelo IP do Servidor
 
-Guia para testar se o backend está rodando usando o IP do servidor: **localhost**
+Guia para testar se o backend está rodando usando o IP do servidor: **SEU_IP_OU_HOST**
 
 ## 🚀 Testes Rápidos
 
@@ -18,17 +18,17 @@ curl http://127.0.0.1:3002/api/health
 
 ```bash
 # Health check via IP
-curl http://localhost:3002/api/health
+curl http://SEU_IP_OU_HOST:3002/api/health
 
 # Com formatação JSON (se tiver jq)
-curl http://localhost:3002/api/health | jq
+curl http://SEU_IP_OU_HOST:3002/api/health | jq
 ```
 
 ### 3. Teste no Navegador
 
 Abra no navegador:
 ```
-http://localhost:3002/api/health
+http://SEU_IP_OU_HOST:3002/api/health
 ```
 
 **Resposta esperada:**
@@ -70,13 +70,13 @@ sudo ss -tlnp | grep 3002
 ### Teste 1: Health Check
 
 ```bash
-curl http://localhost:3002/api/health
+curl http://SEU_IP_OU_HOST:3002/api/health
 ```
 
 ### Teste 2: Login (se tiver usuário)
 
 ```bash
-curl -X POST http://localhost:3002/api/auth/login \
+curl -X POST http://SEU_IP_OU_HOST:3002/api/auth/login \
   -H "Content-Type: application/json" \
   -d '{
     "email": "seu_email@teste.com",
@@ -88,13 +88,13 @@ curl -X POST http://localhost:3002/api/auth/login \
 
 ```bash
 # Primeiro fazer login e salvar token
-TOKEN=$(curl -s -X POST http://localhost:3002/api/auth/login \
+TOKEN=$(curl -s -X POST http://SEU_IP_OU_HOST:3002/api/auth/login \
   -H "Content-Type: application/json" \
   -d '{"email":"seu_email@teste.com","password":"sua_senha"}' \
   | jq -r '.token')
 
 # Usar o token
-curl http://localhost:3002/api/users/profile \
+curl http://SEU_IP_OU_HOST:3002/api/users/profile \
   -H "Authorization: Bearer $TOKEN"
 ```
 
@@ -194,7 +194,7 @@ curl http://localhost:3002/api/health
 ```bash
 #!/bin/bash
 
-IP="localhost"
+IP="SEU_IP_OU_HOST"
 PORT="3002"
 API_URL="http://${IP}:${PORT}/api"
 
@@ -236,7 +236,7 @@ echo "✅ Testes concluídos!"
 - [ ] Porta 3002 escutando (`netstat -tlnp | grep 3002`)
 - [ ] Firewall permitindo porta 3002 (`ufw allow 3002/tcp`)
 - [ ] Health check funciona localmente (`curl http://localhost:3002/api/health`)
-- [ ] Health check funciona pelo IP (`curl http://localhost:3002/api/health`)
+- [ ] Health check funciona pelo IP (`curl http://SEU_IP_OU_HOST:3002/api/health`)
 - [ ] Nginx configurado (se usar proxy reverso)
 
 ---

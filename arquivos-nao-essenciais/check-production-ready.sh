@@ -60,7 +60,7 @@ if [ -f "$BACKEND_DIR/.env" ]; then
         warn "CORS_ORIGIN não está configurado corretamente"
     fi
     
-    if grep -q "JWT_SECRET=" "$BACKEND_DIR/.env" && ! grep -q "JWT_SECRET=desenvolvebem-super-secret" "$BACKEND_DIR/.env"; then
+    if grep -q "JWT_SECRET=" "$BACKEND_DIR/.env" && ! grep -q "JWT_SECRET=GERE_UM_SECRET" "$BACKEND_DIR/.env"; then
         check "JWT_SECRET configurado (não é o padrão)"
     else
         warn "JWT_SECRET pode estar usando valor padrão inseguro"

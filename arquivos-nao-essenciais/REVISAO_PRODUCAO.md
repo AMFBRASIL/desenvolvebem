@@ -11,8 +11,8 @@
 ### 1. **Backend - Configuração de Ambiente (`backend/src/config/env.ts`)**
 
 #### Problemas Corrigidos:
-- ❌ **Removido:** IP hardcoded do banco de dados (`localhost`)
-- ❌ **Removido:** Senha do banco hardcoded (`SUA_SENHA_AQUI`)
+- ❌ **Removido:** IP hardcoded do banco de dados
+- ❌ **Removido:** Senha do banco hardcoded
 - ❌ **Removido:** JWT secrets com valores padrão inseguros
 - ✅ **Atualizado:** Porta padrão de `3000` para `3001`
 - ✅ **Adicionado:** Validação de variáveis obrigatórias em produção
@@ -23,10 +23,10 @@
 port: parseInt(process.env.PORT || '3000'),
 db: {
   host: process.env.DB_HOST || 'localhost',
-  password: process.env.DB_PASSWORD || 'SUA_SENHA_AQUI',
+  password: process.env.DB_PASSWORD || '',
 },
 jwt: {
-  secret: process.env.JWT_SECRET || 'GERE_UM_SECRET_SEGURO_AQUI',
+  secret: process.env.JWT_SECRET || '',
 }
 
 // DEPOIS (SEGURO)

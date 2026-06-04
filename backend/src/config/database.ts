@@ -19,7 +19,7 @@ interface DatabaseConfig {
 const dbConfig: DatabaseConfig = {
   host: process.env.DB_HOST || 'localhost',
   user: process.env.DB_USER || 'db_desenvbem',
-  password: process.env.DB_PASSWORD || 'SUA_SENHA_AQUI',
+  password: process.env.DB_PASSWORD || '',
   database: process.env.DB_NAME || 'db_desenvbem',
   port: parseInt(process.env.DB_PORT || '3306'),
   waitForConnections: true,

@@ -14,7 +14,7 @@ As configurações já estão pré-configuradas com as credenciais do banco de d
 - **HOST**: localhost
 - **DBNAME**: db_desenvbem
 - **DBUSER**: db_desenvbem
-- **DBPASS**: SUA_SENHA_AQUI
+- **DBPASS**: (defina no arquivo .env)
 
 O arquivo `.env` já está criado com essas configurações. Se precisar alterar, edite `backend/.env`.
 
